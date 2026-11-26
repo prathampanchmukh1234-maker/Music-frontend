@@ -1,0 +1,6 @@
+{
+  "name": "Crate & Queue — Music Playlist Manager",
+  "description": "A responsive music library and playlist manager with persistent playlists, simulated playback, and five live-switchable visual themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

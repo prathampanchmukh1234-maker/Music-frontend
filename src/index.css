@@ -1,0 +1,373 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-canvas: var(--bg-canvas);
+  --color-surface: var(--bg-surface);
+  --color-surface-alt: var(--bg-surface-alt);
+  --color-surface-active: var(--bg-surface-active);
+  --color-ink: var(--text-primary);
+  --color-ink-muted: var(--text-muted);
+  --color-edge: var(--border-color);
+  --color-accent: var(--accent);
+  --color-accent-hover: var(--accent-hover);
+  --color-accent-fg: var(--accent-fg);
+  --color-danger: var(--danger);
+  --color-danger-fg: var(--danger-fg);
+  --font-display: var(--font-display-var);
+  --font-body: var(--font-body-var);
+  --font-mono: var(--font-mono-var);
+}
+
+/* ==========================================================================
+   DESIGN TOKENS — 5 SWITCHABLE UI DIRECTIONS
+   ========================================================================== */
+
+:root,
+[data-design="midnight"] {
+  --bg-canvas: #070b19;
+  --bg-canvas-backdrop: radial-gradient(circle at 15% 10%, rgba(124, 58, 237, 0.24), transparent 45%),
+    radial-gradient(circle at 85% 20%, rgba(6, 182, 212, 0.18), transparent 42%),
+    #070b19;
+  --bg-surface: rgba(15, 23, 48, 0.76);
+  --bg-surface-solid: #0f1730;
+  --bg-surface-alt: rgba(30, 41, 78, 0.65);
+  --bg-surface-active: rgba(124, 58, 237, 0.22);
+  --surface-blur: blur(18px);
+
+  --text-primary: #f8fafc;
+  --text-muted: #94a3b8;
+
+  --border-color: rgba(148, 163, 184, 0.22);
+  --border-width: 1px;
+
+  --accent: #8b5cf6;
+  --accent-hover: #7c3aed;
+  --accent-gradient: linear-gradient(135deg, #7c3aed 0%, #06b6d4 100%);
+  --accent-fg: #ffffff;
+  --focus-ring: #22d3ee;
+
+  --danger: #e11d48;
+  --danger-fg: #ffffff;
+
+  --radius-card: 16px;
+  --radius-control: 10px;
+  --radius-chip: 8px;
+
+  --shadow-card: 0 12px 32px -8px rgba(2, 6, 23, 0.65);
+  --shadow-button: 0 4px 16px rgba(124, 58, 237, 0.28);
+  --active-row-shadow: 0 0 24px rgba(34, 211, 238, 0.18);
+
+  --font-display-var: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-body-var: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono-var: "JetBrains Mono", ui-monospace, monospace;
+
+  --kicker-transform: none;
+  --kicker-tracking: 0.01em;
+  --button-press-transform: scale(0.98);
+  color-scheme: dark;
+}
+
+[data-design="editorial"] {
+  --bg-canvas: #fbf8f3;
+  --bg-canvas-backdrop: #fbf8f3;
+  --bg-surface: #ffffff;
+  --bg-surface-solid: #ffffff;
+  --bg-surface-alt: #f3ede3;
+  --bg-surface-active: #faece8;
+  --surface-blur: none;
+
+  --text-primary: #141210;
+  --text-muted: #5c554e;
+
+  --border-color: #ded7cc;
+  --border-width: 1px;
+
+  --accent: #b83322;
+  --accent-hover: #992618;
+  --accent-gradient: #b83322;
+  --accent-fg: #ffffff;
+  --focus-ring: #b83322;
+
+  --danger: #b91c1c;
+  --danger-fg: #ffffff;
+
+  --radius-card: 2px;
+  --radius-control: 2px;
+  --radius-chip: 2px;
+
+  --shadow-card: none;
+  --shadow-button: none;
+  --active-row-shadow: none;
+
+  --font-display-var: "Fraunces", Georgia, serif;
+  --font-body-var: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono-var: "JetBrains Mono", ui-monospace, monospace;
+
+  --kicker-transform: none;
+  --kicker-tracking: 0.02em;
+  --button-press-transform: scale(0.99);
+  color-scheme: light;
+}
+
+[data-design="brutalist"] {
+  --bg-canvas: #ffeb85;
+  --bg-canvas-backdrop: #ffeb85;
+  --bg-surface: #ffffff;
+  --bg-surface-solid: #ffffff;
+  --bg-surface-alt: #7fffd4;
+  --bg-surface-active: #7fffd4;
+  --surface-blur: none;
+
+  --text-primary: #111111;
+  --text-muted: #2d2d2d;
+
+  --border-color: #111111;
+  --border-width: 2px;
+
+  --accent: #ff85b3;
+  --accent-hover: #ff69a1;
+  --accent-gradient: #ff85b3;
+  --accent-fg: #111111;
+  --focus-ring: #111111;
+
+  --danger: #ff4d4d;
+  --danger-fg: #111111;
+
+  --radius-card: 6px;
+  --radius-control: 4px;
+  --radius-chip: 4px;
+
+  --shadow-card: 4px 4px 0px #111111;
+  --shadow-button: 3px 3px 0px #111111;
+  --active-row-shadow: 3px 3px 0px #111111;
+
+  --font-display-var: "Archivo", system-ui, sans-serif;
+  --font-body-var: "DM Sans", system-ui, sans-serif;
+  --font-mono-var: "JetBrains Mono", ui-monospace, monospace;
+
+  --kicker-transform: uppercase;
+  --kicker-tracking: 0.04em;
+  --button-press-transform: translate(2px, 2px);
+  color-scheme: light;
+}
+
+[data-design="swiss"] {
+  --bg-canvas: #ffffff;
+  --bg-canvas-backdrop: #ffffff;
+  --bg-surface: #fafafa;
+  --bg-surface-solid: #fafafa;
+  --bg-surface-alt: #efefef;
+  --bg-surface-active: #f2f2f2;
+  --surface-blur: none;
+
+  --text-primary: #0a0a0a;
+  --text-muted: #525252;
+
+  --border-color: #d4d4d4;
+  --border-width: 1px;
+
+  --accent: #e02401;
+  --accent-hover: #b81d00;
+  --accent-gradient: #e02401;
+  --accent-fg: #ffffff;
+  --focus-ring: #e02401;
+
+  --danger: #dc2626;
+  --danger-fg: #ffffff;
+
+  --radius-card: 0px;
+  --radius-control: 0px;
+  --radius-chip: 0px;
+
+  --shadow-card: none;
+  --shadow-button: none;
+  --active-row-shadow: none;
+
+  --font-display-var: "DM Sans", system-ui, sans-serif;
+  --font-body-var: "DM Sans", system-ui, sans-serif;
+  --font-mono-var: "JetBrains Mono", ui-monospace, monospace;
+
+  --kicker-transform: uppercase;
+  --kicker-tracking: 0.09em;
+  --button-press-transform: scale(0.99);
+  color-scheme: light;
+}
+
+[data-design="vinyl"] {
+  --bg-canvas: #f5ecd9;
+  --bg-canvas-backdrop: #f5ecd9;
+  --bg-surface: #fbf6ec;
+  --bg-surface-solid: #fbf6ec;
+  --bg-surface-alt: #ebdec4;
+  --bg-surface-active: #efe0c1;
+  --surface-blur: none;
+
+  --text-primary: #241a13;
+  --text-muted: #614c3d;
+
+  --border-color: #d5c3a3;
+  --border-width: 1px;
+
+  --accent: #b45309;
+  --accent-hover: #92400e;
+  --accent-gradient: #b45309;
+  --accent-fg: #fffdf9;
+  --focus-ring: #b45309;
+
+  --danger: #b91c1c;
+  --danger-fg: #fffdf9;
+
+  --radius-card: 14px;
+  --radius-control: 10px;
+  --radius-chip: 8px;
+
+  --shadow-card: 0 8px 24px -8px rgba(68, 44, 18, 0.16);
+  --shadow-button: 0 2px 8px rgba(68, 44, 18, 0.12);
+  --active-row-shadow: 0 2px 10px rgba(180, 83, 9, 0.12);
+
+  --font-display-var: "DM Serif Display", Georgia, serif;
+  --font-body-var: "DM Sans", system-ui, sans-serif;
+  --font-mono-var: "JetBrains Mono", ui-monospace, monospace;
+
+  --kicker-transform: none;
+  --kicker-tracking: 0.02em;
+  --button-press-transform: scale(0.98);
+  color-scheme: light;
+}
+
+/* ==========================================================================
+   BASE & UTILITY CLASSES
+   ========================================================================== */
+
+@layer base {
+  html,
+  body {
+    min-height: 100%;
+    background: var(--bg-canvas-backdrop);
+    background-attachment: fixed;
+    color: var(--text-primary);
+    font-family: var(--font-body-var);
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  *:focus-visible {
+    outline: 2px solid var(--focus-ring);
+    outline-offset: 2px;
+  }
+}
+
+.theme-surface {
+  background-color: var(--bg-surface);
+  backdrop-filter: var(--surface-blur);
+  -webkit-backdrop-filter: var(--surface-blur);
+  border: var(--border-width) solid var(--border-color);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+}
+
+.theme-surface-solid {
+  background-color: var(--bg-surface-solid);
+  border: var(--border-width) solid var(--border-color);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+}
+
+.theme-control {
+  border-radius: var(--radius-control);
+  border-width: var(--border-width);
+  border-style: solid;
+}
+
+.theme-btn-primary {
+  background: var(--accent-gradient);
+  color: var(--accent-fg);
+  border: var(--border-width) solid var(--border-color);
+  box-shadow: var(--shadow-button);
+}
+
+[data-design="midnight"] .theme-btn-primary,
+[data-design="editorial"] .theme-btn-primary,
+[data-design="swiss"] .theme-btn-primary,
+[data-design="vinyl"] .theme-btn-primary {
+  border-color: transparent;
+}
+
+.theme-btn-press:active:not(:disabled) {
+  transform: var(--button-press-transform);
+}
+
+[data-design="brutalist"] .theme-btn-press:active:not(:disabled) {
+  box-shadow: 1px 1px 0px #111111;
+}
+
+.theme-kicker {
+  text-transform: var(--kicker-transform);
+  letter-spacing: var(--kicker-tracking);
+}
+
+/* Subtle paper grain overlay exclusively for Warm Analog / Vinyl */
+.vinyl-grain {
+  background-image: radial-gradient(rgba(36, 26, 19, 0.08) 1px, transparent 0);
+  background-size: 16px 16px;
+  opacity: 0.38;
+}
+
+/* Spinning vinyl disc animation */
+@keyframes vinyl-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-vinyl-spin {
+  animation: vinyl-spin 5s linear infinite;
+}
+
+.animate-vinyl-paused {
+  animation: vinyl-spin 5s linear infinite;
+  animation-play-state: paused;
+}
+
+/* Equalizer bar animation inside active CoverArt */
+@keyframes eq-pulse {
+  0%, 100% {
+    height: 30%;
+  }
+  50% {
+    height: 100%;
+  }
+}
+
+.eq-bar {
+  height: 55%;
+  animation: eq-pulse 680ms ease-in-out infinite;
+}
+
+@keyframes modal-enter {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-modal-enter {
+  animation: modal-enter 160ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

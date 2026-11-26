@@ -1,0 +1,156 @@
+[
+  {
+    "id": "song-01",
+    "title": "Neon Harbour",
+    "artist": "Maren Solberg",
+    "album": "Tidal Lights",
+    "genre": "Pop",
+    "duration": 214,
+    "bpm": 118,
+    "audioUrl": "/audio/song-01.wav",
+    "coverAccent": ["#7c3aed", "#06b6d4"]
+  },
+  {
+    "id": "song-02",
+    "title": "Velvet Static",
+    "artist": "The Paper Lanterns",
+    "album": "Overdrive Echo",
+    "genre": "Rock",
+    "duration": 248,
+    "bpm": 124,
+    "audioUrl": "/audio/song-02.wav",
+    "coverAccent": ["#e11d48", "#f97316"]
+  },
+  {
+    "id": "song-03",
+    "title": "Rain on Cassette",
+    "artist": "Koji Takahashi",
+    "album": "Midnight Tape Vol. 2",
+    "genre": "Lo-fi",
+    "duration": 162,
+    "bpm": 78,
+    "audioUrl": "/audio/song-03.wav",
+    "coverAccent": ["#0d9488", "#6366f1"]
+  },
+  {
+    "id": "song-04",
+    "title": "Blue Note at 2AM",
+    "artist": "Hector Vance Quartet",
+    "album": "After Hours Session",
+    "genre": "Jazz",
+    "duration": 312,
+    "bpm": 92,
+    "audioUrl": "/audio/song-04.wav",
+    "coverAccent": ["#1d4ed8", "#0284c7"]
+  },
+  {
+    "id": "song-05",
+    "title": "Glass Meridian",
+    "artist": "Soraia",
+    "album": "Refraction",
+    "genre": "Electronic",
+    "duration": 276,
+    "bpm": 126,
+    "audioUrl": "/audio/song-05.wav",
+    "coverAccent": ["#9333ea", "#ec4899"]
+  },
+  {
+    "id": "song-06",
+    "title": "Concrete Verses",
+    "artist": "Darius Cole",
+    "album": "Borough Nights",
+    "genre": "Hip-Hop",
+    "duration": 198,
+    "bpm": 90,
+    "audioUrl": "/audio/song-06.wav",
+    "coverAccent": ["#d97706", "#dc2626"]
+  },
+  {
+    "id": "song-07",
+    "title": "Sunlit Balcony",
+    "artist": "Clara & The Tides",
+    "album": "Golden Coast",
+    "genre": "Pop",
+    "duration": 189,
+    "bpm": 112,
+    "audioUrl": "/audio/song-07.wav",
+    "coverAccent": ["#f59e0b", "#ec4899"]
+  },
+  {
+    "id": "song-08",
+    "title": "Ironwood Highway",
+    "artist": "Northbound Static",
+    "album": "Dust & Amps",
+    "genre": "Rock",
+    "duration": 265,
+    "bpm": 130,
+    "audioUrl": "/audio/song-08.wav",
+    "coverAccent": ["#b91c1c", "#78350f"]
+  },
+  {
+    "id": "song-09",
+    "title": "Matcha & Vinyl",
+    "artist": "Nori Beats",
+    "album": "Kyoto Rain",
+    "genre": "Lo-fi",
+    "duration": 144,
+    "bpm": 75,
+    "audioUrl": "/audio/song-09.wav",
+    "coverAccent": ["#16a34a", "#0d9488"]
+  },
+  {
+    "id": "song-10",
+    "title": "Brass Echoes",
+    "artist": "Simone Delacroix",
+    "album": "Rue Saint-Denis",
+    "genre": "Jazz",
+    "duration": 294,
+    "bpm": 96,
+    "audioUrl": "/audio/song-10.wav",
+    "coverAccent": ["#b45309", "#7c2d12"]
+  },
+  {
+    "id": "song-11",
+    "title": "Pulse Horizon",
+    "artist": "Kestrel",
+    "album": "Vector Dawn",
+    "genre": "Electronic",
+    "duration": 238,
+    "bpm": 128,
+    "audioUrl": "/audio/song-11.wav",
+    "coverAccent": ["#0891b2", "#4f46e5"]
+  },
+  {
+    "id": "song-12",
+    "title": "Subway Cipher",
+    "artist": "Malik Sterling",
+    "album": "Red Line Stories",
+    "genre": "Hip-Hop",
+    "duration": 211,
+    "bpm": 94,
+    "audioUrl": "/audio/song-12.wav",
+    "coverAccent": ["#475569", "#dc2626"]
+  },
+  {
+    "id": "song-13",
+    "title": "Polaroid Summer",
+    "artist": "June Alvarez",
+    "album": "Analog Days",
+    "genre": "Pop",
+    "duration": 203,
+    "bpm": 108,
+    "audioUrl": "/audio/song-13.wav",
+    "coverAccent": ["#fb7185", "#f59e0b"]
+  },
+  {
+    "id": "song-14",
+    "title": "Afterglow Circuit",
+    "artist": "Lumen & Moss",
+    "album": "Night Telemetry",
+    "genre": "Electronic",
+    "duration": 257,
+    "bpm": 120,
+    "audioUrl": "/audio/song-14.wav",
+    "coverAccent": ["#2563eb", "#10b981"]
+  }
+]
